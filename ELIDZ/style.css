@@ -1,0 +1,93 @@
+body {
+    font-family: Poppins, Arial;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 450px;
+    margin: auto;
+    margin-top: 70px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #0066ff;
+    padding: 12px;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #004cd1;
+}
+
+.dashboard {
+    display: flex;
+}
+
+aside {
+    width: 240px;
+    background: #1d1f27;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+}
+
+aside h2 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+aside a {
+    color: #dce1eb;
+    display: block;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+aside a:hover {
+    background: #2c2f3b;
+}
+
+main {
+    padding: 40px;
+    width: 100%;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
